@@ -1,0 +1,20 @@
+{
+  "startRow": {
+    "method": "GET",
+    "url": "www.google.com",
+    "version": 1.1
+  },
+  "headers": [
+    {
+      "name": "content-type",
+      "value": "text/html"
+    },
+    {
+      "name": "content-type",
+      "value": "text/html"
+    }
+  ],
+  "body": {
+    "type": "text/plain"
+  }
+}
